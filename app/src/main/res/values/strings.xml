@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ذاكرتي</string>
+
+    <!-- الترحيب والتعريف الأولي -->
+    <string name="onb_skip">تخطي</string>
+    <string name="onb_next">التالي</string>
+    <string name="onb_prev">السابق</string>
+    <string name="onb_finish">إنهاء</string>
+
+    <string name="onb_step1_title">أهلاً بك في ذاكرتي</string>
+    <string name="onb_step1_desc">رفيقك الذكي مع ديب سيك.\nيضيف تعليماتك الدائمة وذاكرتك الشخصية تلقائياً لكل محادثة جديدة، مع بقاء كل بياناتك على جهازك فقط بدون أي خوادم خارجية.</string>
+    <string name="onb_step1_badge">🔒 خصوصية كاملة على جهازك</string>
+    <string name="onb_step1_point1">• يستخدم جلستك الحالية في موقع ديب سيك مباشرة بدون مفتاح برمجي.</string>
+    <string name="onb_step1_point2">• لا توجد إعلانات ولا تتبّع ولا اتصالات خارجية.</string>
+    <string name="onb_step1_point3">• زر «ذاكرتي» العائم يتيح لك إدارة الذاكرة والمشاريع بسرعة.</string>
+
+    <string name="onb_step2_title">تعليماتك الدائمة</string>
+    <string name="onb_step2_desc">اكتب أسلوب الإجابة المفضل لديك (مثلاً: أجب بالعربية الفصحى، اشرح بأمثلة عملية، اختصر المقدمات). يمكنك تعديلها لاحقاً في أي وقت.</string>
+    <string name="onb_step2_hint">مثال: أنا باسل، مطوّر عربي. أجبني دائماً باللغة العربية وبخطوات عملية واضحة ومختصرة.</string>
+
+    <string name="onb_step3_title">أضف أول ذاكرة لك</string>
+    <string name="onb_step3_desc">الذاكرات حقائق قصيرة يتذكرها المساعد عنك مثل تخصصك أو هاتفك أو تفضيلاتك. أضف أول ذاكرة الآن أو تخطَّ هذه الخطوة.</string>
+    <string name="onb_step3_hint">مثال: هاتفي سامسونج جالكسي A73 بنظام أندرويد 14 وأفضل الحلول الخفيفة بدون روت.</string>
+    <string name="onb_step3_tags_hint">وسوم اختيارية (مفصولة بفاصلة، مثال: جهاز، برمجة)</string>
+
+    <!-- الواجهة الرئيسية والزر العائم -->
+    <string name="fab_label">ذاكرتي</string>
+    <string name="fab_desc">فتح لوحة الذاكرة والتعليمات والمشاريع</string>
+    <string name="webview_error_title">تعذر تحميل الصفحة</string>
+    <string name="webview_error_desc">تأكد من اتصالك بالإنترنت ثم أعد المحاولة.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="press_back_again">اضغط رجوع مرة أخرى للخروج</string>
+    <string name="external_link_opened">تم فتح الرابط الخارجي في المتصفح</string>
+    <string name="external_link_failed">تعذر فتح الرابط الخارجي</string>
+
+    <!-- التبويبات -->
+    <string name="tab_memory">الذاكرة</string>
+    <string name="tab_instructions">التعليمات</string>
+    <string name="tab_projects">المشاريع</string>
+
+    <!-- رأس اللوحة والإعدادات -->
+    <string name="sheet_title">ذاكرتي</string>
+    <string name="status_active">الحقن مفعّل</string>
+    <string name="status_paused">الحقن متوقف</string>
+    <string name="switch_memory">تفعيل الذاكرة</string>
+    <string name="switch_auto_inject">الحقن التلقائي</string>
+    <string name="settings_title">إعدادات ذاكرتي</string>
+    <string name="settings_desc">الإعدادات</string>
+    <string name="settings_lang_label">اللغة: العربية (ثابتة مع دعم كامل من اليمين لليسار)</string>
+    <string name="settings_first_turn_only">الحقن في أول رسالة فقط من المحادثة</string>
+    <string name="settings_reload_page">إعادة تحميل صفحة ديب سيك</string>
+    <string name="settings_replay_onboarding">إعادة عرض شاشة الترحيب</string>
+    <string name="settings_last_injection">عرض حالة آخر حقن</string>
+    <string name="settings_clear_all">مسح جميع البيانات المحلية</string>
+    <string name="settings_clear_warning">تحذير: هذا الإجراء لا يمكن التراجع عنه! سيتم حذف جميع الذاكرات والمشاريع والتعليمات المحفوظة على جهازك نهائياً. هل تريد المتابعة؟</string>
+    <string name="settings_cleared_toast">تم مسح جميع البيانات المحلية بنجاح</string>
+    <string name="close">إغلاق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="confirm">تأكيد</string>
+
+    <!-- تبويب الذاكرة -->
+    <string name="memory_search_hint">ابحث في الذاكرات أو الوسوم...</string>
+    <string name="memory_add">إضافة ذاكرة</string>
+    <string name="memory_edit_title">تعديل الذاكرة</string>
+    <string name="memory_add_title">إضافة ذاكرة جديدة</string>
+    <string name="memory_text_hint">اكتب المعلومة التي تريد أن يتذكرها المساعد...</string>
+    <string name="memory_tags_hint">وسوم اختيارية (مثال: عمل، دراسة، تفضيل)</string>
+    <string name="memory_empty">لا توجد ذاكرات بعد.\nاضغط «إضافة ذاكرة» لحفظ أول معلومة يتذكرها المساعد دائماً.</string>
+    <string name="memory_required">يرجى كتابة نص الذاكرة أولاً</string>
+    <string name="memory_saved">تم حفظ الذاكرة</string>
+    <string name="memory_deleted">تم حذف الذاكرة</string>
+    <string name="memory_delete_confirm">هل تريد حذف هذه الذاكرة؟ لا يمكن التراجع عن الحذف.</string>
+    <string name="memory_count_fmt">إجمالي الذاكرات: %1$d (المفعّل: %2$d)</string>
+
+    <!-- تبويب التعليمات والشخصيات -->
+    <string name="instructions_label">التعليمات الدائمة (حد أقصى 6000 حرف)</string>
+    <string name="instructions_hint">اكتب هنا التعليمات التي ترغب في حقنها في كل محادثة...</string>
+    <string name="instructions_save">حفظ التعليمات</string>
+    <string name="instructions_clear">مسح</string>
+    <string name="instructions_clear_confirm">تحذير: سيتم مسح نص التعليمات الدائمة بالكامل. هل أنت متأكد؟</string>
+    <string name="instructions_saved">تم حفظ التعليمات وتحديث محرك الحقن</string>
+    <string name="instructions_counter_fmt">%1$d / 6000</string>
+    <string name="instructions_preview">معاينة ما سيُحقن</string>
+    <string name="instructions_preview_title">معاينة كتلة السياق</string>
+    <string name="personas_title">الشخصيات الجاهزة (12 شخصية)</string>
+    <string name="personas_hint">اضغط على أي شخصية لتفعيلها أو إضافة أسلوبها إلى التعليمات.</string>
+    <string name="persona_applied_fmt">تم تفعيل شخصية «%1$s»</string>
+    <string name="persona_cleared">تم إلغاء الشخصية النشطة</string>
+    <string name="persona_none">بدون شخصية</string>
+
+    <!-- تبويب المشاريع -->
+    <string name="projects_add">مشروع جديد</string>
+    <string name="projects_edit_title">تعديل المشروع</string>
+    <string name="projects_add_title">إنشاء مشروع جديد</string>
+    <string name="project_name_hint">اسم المشروع (مثال: تطبيق ذاكرتي)</string>
+    <string name="project_instructions_hint">تعليمات خاصة بهذا المشروع...</string>
+    <string name="project_memories_label">الذاكرات المرتبطة بالمشروع (اختياري):</string>
+    <string name="project_no_memories">لا توجد ذاكرات متاحة للربط بعد.</string>
+    <string name="project_name_required">يرجى إدخال اسم المشروع</string>
+    <string name="project_saved">تم حفظ المشروع</string>
+    <string name="project_deleted">تم حذف المشروع</string>
+    <string name="project_delete_confirm">تحذير: سيتم حذف هذا المشروع نهائياً (ستبقى الذاكرات الأصلية محفوظة). هل تريد المتابعة؟</string>
+    <string name="project_activate">تفعيل</string>
+    <string name="project_active">نشط</string>
+    <string name="project_deactivate">إيقاف التفعيل</string>
+    <string name="project_general_mode">الوضع العام (بدون مشروع نشط)</string>
+    <string name="projects_empty">لا توجد مشاريع بعد.\nأنشئ مشروعاً لتجميع تعليمات وذاكرات خاصة بكل عمل أو موضوع.</string>
+    <string name="project_memories_count_fmt">ذاكرات مرتبطة: %1$d</string>
+    <string name="project_activated_fmt">تم تفعيل المشروع: %1$s</string>
+    <string name="project_deactivated">تم العودة إلى الوضع العام</string>
+
+    <!-- حالة الحقن -->
+    <string name="last_injection_title">حالة محرك الحقن</string>
+    <string name="last_injection_none">لم يتم اعتراض أي طلب محادثة بعد في هذه الجلسة.\nأرسل رسالة داخل ديب سيك ثم عد إلى هنا للتحقق.</string>
+    <string name="injection_count_fmt">عدد مرات الحقن في هذه الجلسة: %1$d</string>
+</resources>

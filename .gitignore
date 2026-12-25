@@ -1,0 +1,18 @@
+# ملفات البناء والكاش
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# ملفات المفاتيح والتوقيع السرية (لا تُرفع إلى GitHub)
+*.jks
+*.keystore
+keystore.properties
+
+# ملفات Android Studio المؤقتة
+.idea/
+*.iml
+.DS_Store
